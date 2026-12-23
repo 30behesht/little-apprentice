@@ -4,7 +4,7 @@
 
 Little Apprentice is an original teaching workshop built for Pollinations quest [#24039 — Teach the AI](https://github.com/pollinations/pollinations/issues/24039). Meet Pico, a curious AI pupil. Teach it a small skill, clarify its question, and give it a practical transfer challenge. Review three specific actions and coach it. Its next mission uses your feedback, and a teacher-rated progress chart shows change between attempts.
 
-
+[Open Little Apprentice](https://30behesht.github.io/little-apprentice/)
 
 ## Try it
 
@@ -40,4 +40,4 @@ Open http://localhost:8000. No build step, backend or package installation is ne
 
 The bundled Vazirmatn font is provided under SIL Open Font License 1.1; see FONT-LICENSE.txt.
 
-[![Made with pollinations.ai](https://img.shields.io/badge/Made%20with-pollinations.ai-ecf874)](https://pollinations.ai/)
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
